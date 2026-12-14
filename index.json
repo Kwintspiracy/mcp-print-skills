@@ -1,0 +1,33 @@
+{
+  "kind": "mcp-print-skills",
+  "format": 1,
+  "version": 1,
+  "publishedAt": "2026-12-14T01:32:35.380Z",
+  "skills": [
+    {
+      "name": "magazine-page",
+      "sha256": "8756206f3ddc11cf94f30ea88b8a59d81f6e7e936fdd787d841a3ad76902eb1e",
+      "bytes": 16683
+    },
+    {
+      "name": "recipe-card",
+      "sha256": "6229e82c22d5cbeb2af05b3cd776da9753cfe7a9bfc00e3717de836eb9b67242",
+      "bytes": 20172
+    },
+    {
+      "name": "revision-cards",
+      "sha256": "8ef814f0162d9c6b0d89c5599f71ed80466ce948f3bcdac28ccc2756256ecdb5",
+      "bytes": 46731
+    },
+    {
+      "name": "summary-page",
+      "sha256": "51aa29b5ac7b2b99b26c801f993b7bc8ea3520fa24e0866ff29ed62a1ea8ef4f",
+      "bytes": 4938
+    },
+    {
+      "name": "travel-journal",
+      "sha256": "d3b66944eb35a6bcb8bfeb1165fced8e912d14771d1289fb1e636d5e452e8891",
+      "bytes": 17519
+    }
+  ]
+}
